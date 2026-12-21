@@ -2,12 +2,23 @@
 
 <p align="center"><strong>A dual-screen Android launcher for FNaF World Refreshed on the AYN Thor.</strong></p>
 
-<p align="center">Keep the world and battles on the widescreen display. Use the bottom touchscreen to check the map, rearrange both teams and choose attacks without reaching over the action.</p>
+<p align="center">
+  <a href="https://github.com/Maddex712/FNaFWorldDS/stargazers"><img src="https://img.shields.io/github/stars/Maddex712/FNaFWorldDS?label=Stars&amp;logo=github" alt="Stars"></a>
+  <a href="https://github.com/Maddex712/FNaFWorldDS/releases"><img src="https://img.shields.io/github/downloads/Maddex712/FNaFWorldDS/total?label=Downloads&amp;color=brightgreen" alt="Downloads"></a>
+  <a href="https://github.com/Maddex712/FNaFWorldDS/releases/latest"><img src="https://img.shields.io/github/v/release/Maddex712/FNaFWorldDS?label=Release" alt="Latest release"></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/Maddex712/FNaFWorldDS/releases/latest/download/FNaFWorldDS.apk"><img alt="Download FNaFWorldDS.apk" src="https://img.shields.io/badge/Download-FNaFWorldDS.apk-2463ce?style=for-the-badge&amp;logo=android&amp;logoColor=white"></a>
   <a href="https://gamejolt.com/games/FWrefreshed/946129"><img alt="Get Refreshed 1.6.1 for Android on Game Jolt" src="https://img.shields.io/badge/Required-Refreshed_1.6.1-563d99?style=for-the-badge"></a>
+  <a href="https://buymeacoffee.com/maddex712"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Maddex712-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Buy Me a Coffee"></a>
 </p>
+
+<p align="center">
+  <a href="shots/title.png"><img src="shots/title.png" width="440" alt="Title artwork above Start, Credits, Settings and Quit on the lower display"></a>
+</p>
+
+<p align="center">Keep the world and battles on the widescreen display. Use the bottom touchscreen to check the map, rearrange both teams and choose attacks.</p>
 
 <p align="center"><a href="#installation">Installation</a> · <a href="#controls">Controls</a> · <a href="https://github.com/Maddex712/FNaFWorldDS/releases">Releases</a> · <a href="BUILDING.md">Build from source</a></p>
 
@@ -51,7 +62,6 @@ The launcher checks for the exact Android build it supports. A different release
 **Battles.** The lower panel shows the active character’s moves. Tap an attack, guard, switch teams or run as those actions become available. The upper screen keeps the enemies, party and health bars in view.
 
 <p align="center">
-  <a href="shots/title.png"><img src="shots/title.png" width="410" alt="Title artwork above Start, Credits, Settings and Quit on the lower display"></a>
   <a href="shots/pause.png"><img src="shots/pause.png" width="410" alt="Fazbear Hills paused above the lower screen’s Resume, Options, Controls and Quit Game menu"></a>
 </p>
 
